@@ -1,0 +1,6 @@
+# v130 frontend rendering upgrade
+Based on v129. Backend, database, CSS and Windows scripts unchanged. Same-page HTML is reconciled in place, with the admin map subtree preserved. Page navigation still replaces content. Existing scroll restoration and form guards retained. Admin marker position and popup updates are skipped when unchanged; fallback schematic is refreshed when visible. JavaScript cache version bumped.
+
+Verification: Node syntax check passed; Python regression suite 2 passed in 7.71s; SQLite integrity check ok; isolated Chromium DOM test passed (heading, map subtree and input identity, text update, navigation). Full application browser navigation was blocked by the environment (ERR_BLOCKED_BY_ADMINISTRATOR); real Leaflet tiles, end-to-end UI, Windows and mobile behavior are not verified in this release. No CPU or memory benchmark was performed. Full snapshots still transmitted and HTML templates still generated; patient/driver map layer redraw remains. Optional DOM test requires Python Playwright and Chromium at /usr/bin/chromium.
+
+The bundled database is the v129 archive copy, not the user's live Windows database. Keep the previous installation and back up current data before migration. Educational simulation only.

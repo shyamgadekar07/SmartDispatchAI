@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: smartdispatch-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SMARTDISPATCH_CLOUD
+        value: "1"
+      - key: DEMO_PASSWORD
+        sync: false

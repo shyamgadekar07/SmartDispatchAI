@@ -1,0 +1,62 @@
+{
+  "http": [
+    {
+      "clients": 10,
+      "requests": 50,
+      "errors": 0,
+      "mean_ms": 77.2,
+      "p95_ms": 144.08,
+      "rps": 116.89,
+      "cpu_core_percent": 109.9,
+      "rss_mib": 187.1
+    },
+    {
+      "clients": 25,
+      "requests": 125,
+      "errors": 0,
+      "mean_ms": 173.33,
+      "p95_ms": 314.44,
+      "rps": 126.58,
+      "cpu_core_percent": 125.6,
+      "rss_mib": 192.6
+    },
+    {
+      "clients": 50,
+      "requests": 250,
+      "errors": 0,
+      "mean_ms": 157.49,
+      "p95_ms": 477.05,
+      "rps": 239.95,
+      "cpu_core_percent": 65.3,
+      "rss_mib": 193.1
+    },
+    {
+      "clients": 100,
+      "requests": 500,
+      "errors": 0,
+      "mean_ms": 298.22,
+      "p95_ms": 868.71,
+      "rps": 256.73,
+      "cpu_core_percent": 66.7,
+      "rss_mib": 193.3
+    }
+  ],
+  "websocket_clients": 100,
+  "websocket_progress": 100,
+  "approval_codes": [
+    200,
+    409,
+    409,
+    409,
+    409,
+    409,
+    409,
+    409,
+    409,
+    409
+  ],
+  "dispatch_count": 1,
+  "integrity": "ok",
+  "platform": "linux",
+  "python": "3.13.5"
+}

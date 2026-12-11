@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+models/*.joblib
+backup*/
+data/
+
+.git/
