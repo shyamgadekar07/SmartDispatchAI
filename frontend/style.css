@@ -34,3 +34,5 @@
 @media(prefers-reduced-motion:reduce){#shell aside{transition:none}}
 
 .trip-timing{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:14px 0}.trip-timing span{border:1px solid #64748b66;border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px}.trip-timing b{font-size:1.05rem}.trip-compare{margin:16px 0}.trip-track{height:12px;background:#64748b33;border-radius:8px;overflow:hidden;margin:5px 0 10px}.trip-track div{height:100%;background:#5285c5}.trip-track.measured div{background:#16a34a}
+
+.leaflet-container.sd-grid-map{background-color:#dbe5eb;background-image:linear-gradient(#9baeba55 1px,transparent 1px),linear-gradient(90deg,#9baeba55 1px,transparent 1px);background-size:40px 40px}.sd-map-notice{background:#fff;color:#24364a;padding:5px 8px;border-radius:4px;font-size:12px;max-width:220px}
